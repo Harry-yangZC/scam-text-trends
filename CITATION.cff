@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "SMS Scam Trends"
+type: software
+authors:
+  - name: "Harry-yangZC"
+repository-code: "https://github.com/Harry-yangZC/scam-text-trends"
+abstract: "An exploratory analysis repository comparing scam-related Google Trends signals with manually collected scam and news event metadata."
+license: MIT
